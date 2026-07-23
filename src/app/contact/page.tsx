@@ -15,7 +15,7 @@ export default function ContactPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <main className="flex-grow pt-20">
-        <section className="py-24 bg-background relative overflow-hidden">
+        <section className="py-16 md:py-24 bg-background relative overflow-hidden">
           {/* Background Decor */}
           <div className="absolute top-0 right-0 w-1/3 h-[800px] bg-primary/5 blur-[120px] -z-10 rounded-full opacity-60"></div>
           <div className="absolute bottom-0 left-0 w-1/4 h-[600px] bg-primary/5 blur-[100px] -z-10 rounded-full opacity-40"></div>
@@ -30,7 +30,7 @@ export default function ContactPage() {
                     <Sparkles className="h-3 w-3" />
                     <span>Support dédié</span>
                   </div>
-                  <h1 className="text-5xl md:text-6xl font-headline font-medium tracking-tighter leading-none text-foreground">
+                  <h1 className="text-[2rem] sm:text-5xl md:text-6xl font-headline font-medium tracking-tight sm:tracking-tighter leading-[1.06] sm:leading-none text-foreground">
                     Parlons de votre <span className="text-primary">croissance</span>.
                   </h1>
                   <p className="text-xl text-muted-foreground font-normal leading-relaxed font-body">

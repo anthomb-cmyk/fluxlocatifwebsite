@@ -45,10 +45,10 @@ export default function ServicesPage() {
     <div className="flex flex-col min-h-screen bg-[#FAFAFA]">
       <Navbar />
       <main className="flex-grow">
-        <section className="pt-36 pb-20 bg-white relative overflow-hidden border-b">
+        <section className="pt-28 pb-14 sm:pt-36 sm:pb-20 bg-white relative overflow-hidden border-b">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] bg-primary/5 -z-10 blur-[120px] rounded-full opacity-60"></div>
           <div className="container mx-auto px-6 text-center max-w-4xl">
-            <h1 className="text-5xl md:text-7xl lg:text-[70px] font-headline font-medium mb-10 tracking-tighter text-slate-900 leading-[1.02] reveal-animation delay-150">
+            <h1 className="text-[2.1rem] sm:text-5xl md:text-7xl lg:text-[70px] font-headline font-medium mb-6 sm:mb-10 tracking-tight sm:tracking-tighter text-slate-900 leading-[1.05] sm:leading-[1.02] reveal-animation delay-150">
               Support Locatif <span className="text-slate-400">Structuré.</span>
             </h1>
             <p className="text-xl md:text-2xl text-slate-500 max-w-2xl mx-auto font-normal leading-[1.5] reveal-animation delay-300 font-body">
@@ -59,7 +59,7 @@ export default function ServicesPage() {
 
         {services.map((service, idx) => (
           <section key={idx} className={cn(
-            "pt-16 pb-32 md:pt-24 md:pb-40 relative overflow-hidden flex items-center min-h-[60vh]",
+            "pt-14 pb-16 md:pt-24 md:pb-40 relative overflow-hidden flex items-center md:min-h-[60vh]",
             idx % 2 === 1 ? "bg-white" : "bg-[#FAFAFA]"
           )}>
             <div className="container mx-auto px-6 max-w-7xl">
@@ -119,7 +119,7 @@ export default function ServicesPage() {
           </section>
         ))}
 
-        <section className="py-24 md:py-32 bg-slate-900 relative overflow-hidden">
+        <section className="py-16 md:py-32 bg-slate-900 relative overflow-hidden">
           <div className="container mx-auto px-6 text-center max-w-4xl relative z-10">
             <h2 className="text-4xl md:text-5xl font-headline font-medium text-white mb-6 tracking-tighter">
               Prêt à structurer votre location ?

@@ -43,7 +43,14 @@ export function ScrollRevealHandler() {
 
     const observeElements = () => {
       const elements = document.querySelectorAll(revealSelector);
+      const viewportH = window.innerHeight;
       elements.forEach((el) => {
+        // Reveal anything already in (or above) the first viewport immediately, so
+        // above-the-fold content (hero) never waits on the async observer callback.
+        if (el.getBoundingClientRect().top < viewportH * 0.95) {
+          el.classList.add("is-visible");
+          return;
+        }
         observer.observe(el);
       });
     };

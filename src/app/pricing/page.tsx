@@ -17,10 +17,10 @@ export default function PricingPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <main className="flex-grow">
-        <section className="py-20 bg-background">
-          <div className="container mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-headline font-medium mb-6">Investissez dans votre tranquillité</h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-12 font-body">
+        <section className="pt-28 pb-14 sm:pt-32 sm:pb-20 bg-background">
+          <div className="container mx-auto px-6 text-center">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-headline font-medium mb-6 tracking-tight text-balance">Investissez dans votre tranquillité</h1>
+            <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-12 font-body">
               Des forfaits fixes, transparents et sans engagement à long terme. Le prix de l&apos;efficacité locative.
             </p>
           </div>

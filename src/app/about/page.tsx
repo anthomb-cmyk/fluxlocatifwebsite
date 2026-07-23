@@ -15,7 +15,7 @@ export default function AboutPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <main className="flex-grow">
-        <section className="py-24 md:py-32 bg-background relative overflow-hidden">
+        <section className="py-16 md:py-32 bg-background relative overflow-hidden">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] bg-primary/5 -z-10 blur-[120px] rounded-full opacity-60"></div>
           <div className="absolute -top-24 -right-24 w-96 h-96 bg-primary/5 rounded-full blur-[80px]"></div>
 
@@ -25,8 +25,8 @@ export default function AboutPage() {
                 <Sparkles className="h-3.5 w-3.5" />
                 <span>Notre Identité</span>
               </div>
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-medium mb-10 tracking-tighter leading-[1.1] text-gradient reveal-animation delay-150 pb-2">
-                Un barrière radicale contre le bruit locatif
+              <h1 className="text-[2rem] sm:text-4xl md:text-6xl lg:text-7xl font-headline font-medium mb-8 sm:mb-10 tracking-tight sm:tracking-tighter leading-[1.12] sm:leading-[1.1] text-gradient reveal-animation delay-150 pb-2">
+                Une barrière radicale contre le bruit locatif
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto font-normal reveal-animation delay-300 leading-relaxed font-body">
                 FluxLocatif aide les propriétaires à ne plus jamais perdre de temps avec des candidats non qualifiés. Nous filtrons, vous louez.
@@ -66,7 +66,7 @@ export default function AboutPage() {
 
               <div className="glass-card p-12 md:p-24 rounded-[3rem] md:rounded-[5rem] reveal-animation delay-300 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-primary/10 rounded-full blur-[120px] -mr-48 -mt-48 opacity-50"></div>
-                <h2 className="text-4xl md:text-6xl font-headline font-medium mb-20 text-center tracking-tighter text-gradient">Ce qui nous distingue</h2>
+                <h2 className="text-3xl sm:text-4xl md:text-6xl font-headline font-medium mb-12 sm:mb-20 text-center tracking-tight sm:tracking-tighter text-gradient">Ce qui nous distingue</h2>
                 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
                   {[

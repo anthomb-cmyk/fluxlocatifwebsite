@@ -19,19 +19,20 @@ export function Hero() {
           <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(110,140,190,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(110,140,190,0.08)_1px,transparent_1px)] bg-[size:58px_58px]" />
         </div>
         <div className="absolute inset-x-0 top-0 h-[360px] bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.95),transparent_75%)]" />
-        <div className="absolute left-[-18%] top-[18%] h-[30rem] w-[30rem] rounded-full bg-blue-200/22 blur-[130px]" />
-        <div className="absolute right-[-18%] top-[18%] h-[30rem] w-[30rem] rounded-full bg-blue-200/22 blur-[130px]" />
-        <div className="absolute left-[-12%] bottom-[-14%] h-[26rem] w-[42rem] rounded-full bg-blue-300/18 blur-[125px]" />
-        <div className="absolute right-[-12%] bottom-[-14%] h-[26rem] w-[42rem] rounded-full bg-blue-300/18 blur-[125px]" />
-        <div className="absolute bottom-0 left-0 h-[360px] w-[42%] opacity-40 [mask-image:linear-gradient(to_top,black,transparent)]">
+        {/* Ambient glows: full stack on sm+, trimmed + lighter blur on mobile to keep scroll paint cheap */}
+        <div className="absolute left-[-18%] top-[18%] h-[22rem] w-[22rem] rounded-full bg-blue-200/25 blur-[70px] sm:h-[30rem] sm:w-[30rem] sm:blur-[130px]" />
+        <div className="absolute right-[-18%] top-[18%] hidden h-[30rem] w-[30rem] rounded-full bg-blue-200/22 blur-[130px] sm:block" />
+        <div className="absolute left-[-12%] bottom-[-14%] hidden h-[26rem] w-[42rem] rounded-full bg-blue-300/18 blur-[125px] sm:block" />
+        <div className="absolute right-[-12%] bottom-[-14%] hidden h-[26rem] w-[42rem] rounded-full bg-blue-300/18 blur-[125px] sm:block" />
+        <div className="absolute bottom-0 left-0 hidden h-[360px] w-[42%] opacity-40 [mask-image:linear-gradient(to_top,black,transparent)] sm:block">
           <div className="absolute inset-0 bg-[repeating-linear-gradient(152deg,rgba(120,150,210,0.18)_0px,rgba(120,150,210,0.18)_1px,transparent_1px,transparent_24px)]" />
         </div>
-        <div className="absolute bottom-0 right-0 h-[360px] w-[42%] opacity-40 [mask-image:linear-gradient(to_top,black,transparent)]">
+        <div className="absolute bottom-0 right-0 hidden h-[360px] w-[42%] opacity-40 [mask-image:linear-gradient(to_top,black,transparent)] sm:block">
           <div className="absolute inset-0 bg-[repeating-linear-gradient(28deg,rgba(120,150,210,0.18)_0px,rgba(120,150,210,0.18)_1px,transparent_1px,transparent_24px)]" />
         </div>
-        <div className="absolute left-1/2 top-[42%] h-[13rem] w-[34rem] -translate-x-1/2 rounded-full bg-white/90 blur-[85px]" />
-        <div className="absolute left-1/2 bottom-[10%] h-[20rem] w-[58rem] -translate-x-1/2 rounded-full bg-blue-200/18 blur-[120px]" />
-        <div className="absolute left-1/2 bottom-[4%] h-[15rem] w-[42rem] -translate-x-1/2 rounded-full bg-white/90 blur-[72px]" />
+        <div className="absolute left-1/2 top-[42%] hidden h-[13rem] w-[34rem] -translate-x-1/2 rounded-full bg-white/90 blur-[85px] sm:block" />
+        <div className="absolute left-1/2 bottom-[10%] h-[15rem] w-[38rem] -translate-x-1/2 rounded-full bg-blue-200/18 blur-[70px] sm:h-[20rem] sm:w-[58rem] sm:blur-[120px]" />
+        <div className="absolute left-1/2 bottom-[4%] hidden h-[15rem] w-[42rem] -translate-x-1/2 rounded-full bg-white/90 blur-[72px] sm:block" />
       </div>
 
       <div className="container relative z-10 mx-auto px-6" style={{ position: "relative", zIndex: 10, overflow: "visible" }}>

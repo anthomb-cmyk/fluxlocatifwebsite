@@ -35,7 +35,7 @@ export function HowItWorks() {
   ];
 
   return (
-    <section id="how-it-works" className="relative overflow-hidden bg-white py-24 md:py-36">
+    <section id="how-it-works" className="relative overflow-hidden bg-white py-16 md:py-36">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.05),transparent_34%)]" />
       <div className="container mx-auto px-6">
         <div className="reveal-animation reveal-title mb-12">
