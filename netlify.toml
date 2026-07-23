@@ -1,0 +1,6 @@
+# Netlify build configuration.
+# Next.js production builds for this site exceed Node's default ~2GB heap and
+# OOM during page generation ("JavaScript heap out of memory"). Raise the limit
+# so the build completes. The Next.js runtime plugin is configured in the UI.
+[build.environment]
+  NODE_OPTIONS = "--max-old-space-size=4096"
