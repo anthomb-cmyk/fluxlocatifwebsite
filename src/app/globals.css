@@ -75,6 +75,22 @@
     will-change: transform, opacity;
   }
 
+  /* No-JS / pre-boot safety: if the page hasn't been marked reveal-ready (JS disabled or
+     still loading), show all reveal content at rest instead of leaving it invisible. */
+  html:not(.reveal-on) .reveal-animation,
+  html:not(.reveal-on) .scroll-fade-up,
+  html:not(.reveal-on) .scroll-from-left,
+  html:not(.reveal-on) .scroll-from-right,
+  html:not(.reveal-on) .scroll-scale-in,
+  html:not(.reveal-on) .scroll-tilt-in,
+  html:not(.reveal-on) .scroll-blur-in,
+  html:not(.reveal-on) .scroll-clip-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+  }
+
   .reveal-title {
     transform: translateY(24px);
     transition: all 0.72s cubic-bezier(0.22, 1, 0.36, 1);

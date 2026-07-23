@@ -40,7 +40,7 @@ export function FAQPreview() {
   const { t } = useLang();
 
   return (
-    <section id="faq" className="relative overflow-hidden bg-[#fbfcff] py-24 md:py-36">
+    <section id="faq" className="relative overflow-hidden bg-[#fbfcff] py-16 md:py-36">
       <div className="section-grid section-fade absolute inset-0 opacity-40" />
       <div className="container mx-auto px-6">
         <div className="reveal-animation reveal-title mx-auto max-w-3xl text-center">

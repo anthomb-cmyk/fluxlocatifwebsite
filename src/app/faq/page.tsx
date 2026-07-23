@@ -17,10 +17,10 @@ export default function FAQPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <main className="flex-grow">
-        <section className="py-20 bg-background">
-          <div className="container mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-headline font-medium mb-6">Questions Fréquentes</h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-body font-normal">
+        <section className="pt-28 pb-14 sm:pt-32 sm:pb-20 bg-background">
+          <div className="container mx-auto px-6 text-center">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-headline font-medium mb-6 tracking-tight">Questions Fréquentes</h1>
+            <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto font-body font-normal">
               Tout ce que vous devez savoir sur notre service d&apos;optimisation locative.
             </p>
           </div>
@@ -28,7 +28,7 @@ export default function FAQPage() {
 
         <FAQPreview />
 
-        <section className="py-20 bg-muted/30 border-t">
+        <section className="py-16 md:py-20 bg-muted/30 border-t">
           <div className="container mx-auto px-4 text-center max-w-2xl">
             <h2 className="text-2xl font-headline font-medium mb-4">Vous avez d&apos;autres questions ?</h2>
             <p className="text-muted-foreground mb-8 font-body font-normal">

@@ -162,7 +162,7 @@ export function Benefits() {
   const bottomCards = benefitCards.slice(3);
 
   return (
-    <section id="benefits" className="relative overflow-hidden bg-[#f8fbff] py-20 md:py-36">
+    <section id="benefits" className="relative overflow-hidden bg-[#f8fbff] py-16 md:py-36">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(59,130,246,0.08),transparent_40%)]" />
       <div className="container relative mx-auto px-6">
         <div className="reveal-animation reveal-title mb-12">

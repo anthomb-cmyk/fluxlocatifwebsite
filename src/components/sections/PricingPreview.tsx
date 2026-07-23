@@ -136,7 +136,7 @@ function PricingPlanCard({ plan, index }: { plan: Plan; index: number }) {
 
 export function PricingPreview() {
   return (
-    <section id="pricing" className="relative overflow-hidden bg-white py-24 md:py-36">
+    <section id="pricing" className="relative overflow-hidden bg-white py-16 md:py-36">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.04),transparent_30%)]" />
       <div className="container mx-auto px-6">
         <div className="mx-auto max-w-3xl text-center">

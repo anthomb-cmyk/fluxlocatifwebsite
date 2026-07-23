@@ -174,7 +174,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
 
-        <section className="relative overflow-hidden bg-[#fbfcff] py-24 md:py-36">
+        <section className="relative overflow-hidden bg-[#fbfcff] py-16 md:py-36">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.06),transparent_38%)]" />
           <div className="section-grid section-fade absolute inset-0 opacity-60" />
           <div className="container relative mx-auto px-6">
@@ -222,7 +222,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="services" className="relative overflow-hidden bg-white py-24 md:py-32">
+        <section id="services" className="relative overflow-hidden bg-white py-16 md:py-32">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.05),transparent_34%)]" />
           <div className="container relative mx-auto px-6">
             <div className="reveal-animation reveal-title mb-12">
@@ -280,7 +280,7 @@ export default function Home() {
         <HowItWorks />
         <Benefits />
 
-        <section className="bg-white py-24 md:py-36">
+        <section className="bg-white py-16 md:py-36">
           <div className="container mx-auto px-6">
             <div className="reveal-animation reveal-title mb-12">
               <div className="mb-6 inline-flex items-center gap-2">
@@ -328,7 +328,7 @@ export default function Home() {
 
         <FAQPreview />
 
-        <section className="relative overflow-hidden bg-slate-950 py-24 md:py-32">
+        <section className="relative overflow-hidden bg-slate-950 py-16 md:py-32">
           <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-gradient-to-r from-transparent via-blue-500/30 to-transparent" />
           <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 translate-y-8 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
