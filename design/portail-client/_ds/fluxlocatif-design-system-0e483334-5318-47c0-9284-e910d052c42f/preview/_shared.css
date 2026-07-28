@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #020617;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  padding: 20px;
+}
+.headline { font-family: 'Geist', 'Inter', sans-serif; font-weight: 500; letter-spacing: -0.03em; color: #020617; }
+.body { font-family: 'Inter', sans-serif; }
+.mono { font-family: 'Geist Mono', ui-monospace, monospace; }
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: #3b82f6;
+}
+.card-root {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column;
+}
+.label { font-size: 11px; color: #94a3b8; font-weight: 500; letter-spacing: 0.02em; }
+.hex { font-family: 'Geist Mono', monospace; font-size: 10px; color: #64748b; }

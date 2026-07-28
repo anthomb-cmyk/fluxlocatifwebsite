@@ -1,0 +1,314 @@
+/* =====================================================================
+   FluxLocatif — Colors & Type
+   Mirrors src/app/globals.css + tailwind.config.ts from the codebase.
+   Values use HSL triplets so they can be consumed as hsl(var(--x)).
+   ===================================================================== */
+
+/* ---- Webfonts (CDN, matches the Next.js font loaders) --------------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ---------- Core tokens (HSL triplets) ---------- */
+  --background: 0 0% 100%;
+  --foreground: 224 71% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 71% 4%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 71% 4%;
+  --primary: 221 83% 53%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 221 83% 53%;
+  --radius: 0.75rem;
+
+  /* ---------- Flat hex aliases (for quick use) ---------- */
+  --fl-blue-50:  #eff6ff;
+  --fl-blue-100: #dbeafe;
+  --fl-blue-200: #bfdbfe;
+  --fl-blue-300: #93c5fd;
+  --fl-blue-400: #60a5fa;
+  --fl-blue-500: #3b82f6;  /* brand primary */
+  --fl-blue-600: #2563eb;  /* primary end-of-gradient */
+  --fl-blue-700: #1d4ed8;
+
+  --fl-slate-50:  #f8fafc;
+  --fl-slate-100: #f1f5f9;
+  --fl-slate-200: #e2e8f0;
+  --fl-slate-300: #cbd5e1;
+  --fl-slate-400: #94a3b8;
+  --fl-slate-500: #64748b;
+  --fl-slate-600: #475569;
+  --fl-slate-700: #334155;
+  --fl-slate-800: #1e293b;
+  --fl-slate-900: #0f172a;
+  --fl-slate-950: #020617;
+
+  --fl-emerald-50:  #ecfdf5;
+  --fl-emerald-100: #d1fae5;
+  --fl-emerald-300: #6ee7b7;
+  --fl-emerald-500: #10b981;
+  --fl-emerald-600: #059669;
+  --fl-emerald-700: #047857;
+
+  --fl-amber-50:  #fffbeb;
+  --fl-amber-300: #fcd34d;
+  --fl-amber-500: #f59e0b;
+
+  --fl-red-300: #fca5a5;
+  --fl-red-500: #ef4444;
+
+  /* ---------- Semantic surfaces ---------- */
+  --fl-surface-page:     #ffffff;
+  --fl-surface-tint-a:   #fbfcff;   /* cool near-white */
+  --fl-surface-tint-b:   #f8fbff;   /* section alt */
+  --fl-surface-sales-bg: #f7f8fb;
+  --fl-surface-dark:     #0f172a;   /* CTA + sales sidebar */
+
+  /* ---------- Foreground ---------- */
+  --fl-fg-1: #020617;   /* slate-950, headlines */
+  --fl-fg-2: #0f172a;   /* slate-900, body emphasis */
+  --fl-fg-3: #334155;   /* slate-700, body */
+  --fl-fg-4: #64748b;   /* slate-500, secondary */
+  --fl-fg-5: #94a3b8;   /* slate-400, tertiary / placeholder */
+  --fl-fg-invert: #ffffff;
+
+  /* ---------- Borders ---------- */
+  --fl-border-subtle: #f1f5f9;  /* slate-100 */
+  --fl-border:        #e2e8f0;  /* slate-200 */
+  --fl-border-glass:  rgba(255,255,255,0.85);
+
+  /* ---------- Shadows (outer) ---------- */
+  --fl-shadow-xs:      0 10px 26px rgba(15,23,42,0.05);
+  --fl-shadow-sm:      0 18px 50px rgba(15,23,42,0.05);
+  --fl-shadow-md:      0 20px 60px rgba(15,23,42,0.05);
+  --fl-shadow-lg:      0 28px 85px rgba(15,23,42,0.08);
+  --fl-shadow-hero:    0 28px 70px rgba(15,23,42,0.10);
+  --fl-shadow-cta:     0 16px 40px rgba(59,130,246,0.30);
+  --fl-shadow-cta-sm:  0 12px 30px rgba(59,130,246,0.24);
+
+  /* ---------- Radii ---------- */
+  --fl-radius-pill:  9999px;
+  --fl-radius-sm:    calc(var(--radius) - 4px);   /* 8px */
+  --fl-radius-md:    calc(var(--radius) - 2px);   /* 10px */
+  --fl-radius-lg:    var(--radius);               /* 12px */
+  --fl-radius-xl:    16px;
+  --fl-radius-2xl:   24px;
+  --fl-radius-3xl:   28px;
+  --fl-radius-4xl:   32px;
+  --fl-radius-hero:  36px;
+
+  /* ---------- Spacing scale (4px base, Tailwind parity) ---------- */
+  --fl-space-1: 4px;
+  --fl-space-2: 8px;
+  --fl-space-3: 12px;
+  --fl-space-4: 16px;
+  --fl-space-5: 20px;
+  --fl-space-6: 24px;
+  --fl-space-8: 32px;
+  --fl-space-10: 40px;
+  --fl-space-12: 48px;
+  --fl-space-16: 64px;
+  --fl-space-20: 80px;
+  --fl-space-24: 96px;
+
+  /* ---------- Typography ---------- */
+  --fl-font-body:     'Inter', system-ui, -apple-system, sans-serif;
+  --fl-font-headline: 'Geist', 'Inter', sans-serif;
+  --fl-font-mono:     'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type scale — display (Geist, medium 500, tight tracking) */
+  --fl-h1-size: clamp(2rem, 4.2vw + 1rem, 4rem);    /* 32 → 64 */
+  --fl-h1-lh:   1.08;
+  --fl-h1-ls:   -0.045em;
+  --fl-h2-size: clamp(1.75rem, 2.8vw + 0.75rem, 3rem); /* 28 → 48 */
+  --fl-h2-lh:   1.1;
+  --fl-h2-ls:   -0.04em;
+  --fl-h3-size: 1.5rem;
+  --fl-h3-lh:   1.15;
+  --fl-h3-ls:   -0.03em;
+  --fl-h4-size: 1.25rem;
+  --fl-h4-lh:   1.25;
+  --fl-h4-ls:   -0.025em;
+
+  /* Body */
+  --fl-body-size:   15px;
+  --fl-body-lh:     1.7;
+  --fl-body-sm:     13px;
+  --fl-body-lg:     17px;
+
+  /* Eyebrow */
+  --fl-eyebrow-size: 12px;
+  --fl-eyebrow-ls:   0.2em;
+
+  /* ---------- Motion ---------- */
+  --fl-ease-soft:  cubic-bezier(0.22, 1, 0.36, 1);
+  --fl-ease-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --fl-dur-fast:   0.2s;
+  --fl-dur-med:    0.4s;
+  --fl-dur-slow:   0.9s;
+  --fl-dur-reveal: 1s;
+}
+
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --card: 222.2 84% 4.9%;
+  --card-foreground: 210 40% 98%;
+  --primary: 217.2 91.2% 59.8%;
+  --primary-foreground: 222.2 47.4% 11.2%;
+  --secondary: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --border: 217.2 32.6% 17.5%;
+  --input: 217.2 32.6% 17.5%;
+  --ring: 224.3 76.3% 48%;
+}
+
+/* =====================================================================
+   Semantic element styles
+   ===================================================================== */
+body {
+  font-family: var(--fl-font-body);
+  color: var(--fl-fg-1);
+  background: var(--fl-surface-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--fl-font-headline);
+  font-weight: 500;
+  color: var(--fl-fg-1);
+  margin: 0;
+  text-wrap: balance;
+}
+h1 { font-size: var(--fl-h1-size); line-height: var(--fl-h1-lh); letter-spacing: var(--fl-h1-ls); }
+h2 { font-size: var(--fl-h2-size); line-height: var(--fl-h2-lh); letter-spacing: var(--fl-h2-ls); }
+h3 { font-size: var(--fl-h3-size); line-height: var(--fl-h3-lh); letter-spacing: var(--fl-h3-ls); }
+h4 { font-size: var(--fl-h4-size); line-height: var(--fl-h4-lh); letter-spacing: var(--fl-h4-ls); }
+
+p { font-size: var(--fl-body-size); line-height: var(--fl-body-lh); color: var(--fl-fg-4); margin: 0; }
+small { font-size: var(--fl-body-sm); color: var(--fl-fg-4); }
+code, pre, kbd { font-family: var(--fl-font-mono); font-size: 0.92em; }
+
+.fl-eyebrow {
+  font-family: var(--fl-font-body);
+  font-size: var(--fl-eyebrow-size);
+  font-weight: 600;
+  letter-spacing: var(--fl-eyebrow-ls);
+  text-transform: uppercase;
+  color: var(--fl-blue-500);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.fl-eyebrow::before {
+  content: "";
+  width: 6px; height: 6px;
+  border-radius: 9999px;
+  background: var(--fl-blue-500);
+}
+
+/* =====================================================================
+   Utility classes (lightweight, no Tailwind required)
+   ===================================================================== */
+.fl-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 8px;
+  height: 48px; padding: 0 24px;
+  border-radius: var(--fl-radius-pill);
+  font-family: var(--fl-font-body);
+  font-weight: 600; font-size: 15px;
+  transition: transform var(--fl-dur-med) var(--fl-ease-soft),
+              box-shadow var(--fl-dur-med) var(--fl-ease-soft),
+              background-color var(--fl-dur-med) var(--fl-ease-soft);
+  border: 0;
+  cursor: pointer;
+}
+.fl-btn-primary {
+  background: linear-gradient(to right, var(--fl-blue-500), var(--fl-blue-600));
+  color: #fff;
+  box-shadow: var(--fl-shadow-cta-sm);
+}
+.fl-btn-primary:hover {
+  transform: scale(1.01);
+  box-shadow: var(--fl-shadow-cta);
+}
+.fl-btn-outline {
+  background: rgba(255,255,255,0.92);
+  color: var(--fl-fg-3);
+  border: 1px solid var(--fl-border);
+  box-shadow: var(--fl-shadow-xs);
+}
+.fl-btn-outline:hover { background: #fff; }
+
+.fl-card {
+  background: #fff;
+  border: 1px solid var(--fl-border-subtle);
+  border-radius: var(--fl-radius-4xl);
+  box-shadow: var(--fl-shadow-md);
+  padding: 24px;
+  transition: transform var(--fl-dur-med) var(--fl-ease-soft),
+              box-shadow var(--fl-dur-med) var(--fl-ease-soft);
+}
+.fl-card:hover { transform: translateY(-4px); box-shadow: var(--fl-shadow-lg); }
+
+.fl-icon-chip {
+  width: 44px; height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: var(--fl-radius-xl);
+  background: var(--fl-blue-50);
+  border: 1px solid var(--fl-blue-100);
+  color: var(--fl-blue-500);
+  box-shadow: var(--fl-shadow-xs);
+}
+
+.fl-capsule {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 26px; padding: 0 10px;
+  border-radius: var(--fl-radius-pill);
+  font-family: var(--fl-font-body);
+  font-size: 11px; font-weight: 600;
+  border: 1px solid var(--fl-blue-100);
+  background: var(--fl-blue-50);
+  color: var(--fl-blue-500);
+}
+.fl-capsule-success {
+  border-color: var(--fl-emerald-100);
+  background: var(--fl-emerald-50);
+  color: var(--fl-emerald-600);
+}
+
+.fl-input {
+  height: 40px; width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--fl-border);
+  border-radius: var(--fl-radius-md);
+  background: #fff;
+  font-family: var(--fl-font-body);
+  font-size: 15px;
+  color: var(--fl-fg-1);
+  transition: border-color var(--fl-dur-fast), box-shadow var(--fl-dur-fast);
+}
+.fl-input::placeholder { color: var(--fl-fg-5); }
+.fl-input:focus {
+  outline: 0;
+  border-color: var(--fl-blue-500);
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.18);
+}
+
+.fl-section-grid {
+  background-image:
+    linear-gradient(to right, rgba(148,163,184,0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148,163,184,0.08) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+.fl-section-fade { mask-image: radial-gradient(circle at center, black 52%, transparent 88%); }
